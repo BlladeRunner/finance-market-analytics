@@ -1,0 +1,18 @@
+# Python venv
+.venv/
+env/
+
+# VSCode
+.vscode/*
+!.vscode/settings.json
+
+# Data
+data/raw/
+*.csv
+
+# SQLite
+*.db
+
+# Caches
+__pycache__/
+*.pyc

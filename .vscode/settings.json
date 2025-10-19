@@ -1,0 +1,10 @@
+{
+  "sqltools.connections": [
+    {
+      "previewLimit": 1000,
+      "name": "Market",
+      "driver": "SQLite",
+      "database": "${workspaceFolder}/db/market.db"
+    }
+  ]
+}
